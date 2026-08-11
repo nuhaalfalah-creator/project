@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 100" role="img" aria-labelledby="t">
+<title>Mega Kitchen Set</title>
+<rect width="420" height="100" rx="18" fill="#171714"/>
+<text x="28" y="57" font-family="Georgia,serif" font-size="42" font-weight="700" fill="#fff">MEGA</text>
+<text x="180" y="57" font-family="Arial,sans-serif" font-size="23" letter-spacing="4" fill="#B48B57">KITCHEN SET</text>
+<path d="M180 70h205" stroke="#B48B57" stroke-width="2"/>
+</svg>
